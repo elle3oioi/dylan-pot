@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dylan Hernandez · Baby Photo Album 🍼</title>
+<meta name="description" content="A sweet collection of Dylan Hernandez's most precious moments — welcome to his christening photo album.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-baby">🍼</div>
+  <div class="loader-dots"><span></span><span></span><span></span></div>
+  <p class="loader-text">Preparing Dylan's album…</p>
+</div>
+
+<!-- AMBIENT DECORATIONS -->
+<div class="deco-layer" id="deco-layer" aria-hidden="true"></div>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-logo">
+    Dylan
+    <small>Photo Album</small>
+  </div>
+  <ul class="nav-pills">
+    <li><a href="#gallery">📸 Gallery</a></li>
+    <li><a href="#moments">🌟 Moments</a></li>
+    <li><a href="#memories">💝 Memories</a></li>
+    <li><a href="#wishes">✉️ Wishes</a></li>
+  </ul>
+  <button class="nav-burger" id="burger-btn" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="#gallery"  onclick="closeNav()">📸 Gallery</a>
+  <a href="#moments"  onclick="closeNav()">🌟 Moments</a>
+  <a href="#memories" onclick="closeNav()">💝 Memories</a>
+  <a href="#wishes"   onclick="closeNav()">✉️ Wishes</a>
+</div>
+
+<!-- ════════════ HERO ════════════ -->
+<header class="hero" id="top">
+  <div class="hero-clouds" aria-hidden="true">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+  </div>
+
+  <!-- Polaroid scatter (signature) -->
+  <div class="polaroids" id="polaroid-stage" aria-hidden="true">
+    <div class="polaroid" id="pol0" style="width:140px;top:12%;left:5%;transform:rotate(-12deg)">
+      <div class="polaroid-img" style="background:linear-gradient(135deg,#FFD6E7,#EAE0FF)">👶</div>
+      <p class="polaroid-label">Day 1</p>
+    </div>
+    <div class="polaroid" id="pol1" style="width:120px;top:20%;right:6%;transform:rotate(8deg)">
+      <div class="polaroid-img" style="background:linear-gradient(135deg,#C8E6FF,#D4F0D0)">🍼</div>
+      <p class="polaroid-label">First Feed</p>
+    </div>
+    <div class="polaroid" id="pol2" style="width:130px;bottom:22%;left:8%;transform:rotate(6deg)">
+      <div class="polaroid-img" style="background:linear-gradient(135deg,#FFF3C4,#D4F0D0)">😴</div>
+      <p class="polaroid-label">Nap Time</p>
+    </div>
+    <div class="polaroid" id="pol3" style="width:115px;bottom:25%;right:5%;transform:rotate(-9deg)">
+      <div class="polaroid-img" style="background:linear-gradient(135deg,#EAE0FF,#FFD6E7)">😊</div>
+      <p class="polaroid-label">First Smile</p>
+    </div>
+    <div class="polaroid" id="pol4" style="width:110px;top:55%;left:2%;transform:rotate(14deg)">
+      <div class="polaroid-img" style="background:linear-gradient(135deg,#D4F0D0,#C8E6FF)">🛁</div>
+      <p class="polaroid-label">Bath Time</p>
+    </div>
+    <div class="polaroid" id="pol5" style="width:125px;top:60%;right:3%;transform:rotate(-5deg)">
+      <div class="polaroid-img" style="background:linear-gradient(135deg,#FFF3C4,#FFD6E7)">🙏</div>
+      <p class="polaroid-label">Christening</p>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge">🕊️ Holy Christening · 2025</div>
+    <h1 class="hero-name">Dylan Hernandez</h1>
+    <p class="hero-sub">A little miracle wrapped in love</p>
+    <p class="hero-date">June 29, 2025 · Taal, Batangas</p>
+    <a href="#gallery" class="hero-cta">
+      <span>Browse Photos</span>
+      <span>📷</span>
+    </a>
+  </div>
+
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span>Scroll to explore</span>
+    <div class="scroll-bounce">↓</div>
+  </div>
+</header>
+
+<!-- ════════════ FEATURED ════════════ -->
+<section class="featured section" aria-labelledby="featured-title">
+  <div class="section-inner">
+    <div class="featured-card reveal">
+      <div class="featured-image">👼</div>
+      <div class="featured-body">
+        <div class="featured-tag">✨ Featured Photo</div>
+        <h2 class="featured-name" id="featured-title">Our Little Blessing</h2>
+        <p class="featured-quote">
+          "Before you were born, you were already loved more than you'll ever know. 
+          Today, Dylan, the whole world got a little brighter."
+        </p>
+        <div class="featured-stats">
+          <div class="stat">
+            <span class="stat-num">💛</span>
+            <span class="stat-label">Infinite<br>Love</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">1st</span>
+            <span class="stat-label">Holy<br>Baptism</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">✞</span>
+            <span class="stat-label">Blessed<br>Forever</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ GALLERY ════════════ -->
+<section class="gallery-section section" id="gallery" aria-labelledby="gallery-title">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="section-tag">📸 Photo Collection</span>
+      <h2 class="section-title" id="gallery-title">Dylan's Baby Album</h2>
+      <p class="section-sub">Tap any photo to view it up close</p>
+    </div>
+
+    <div class="filter-bar reveal" role="tablist" aria-label="Filter photos by category">
+      <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">🌟 All Photos</button>
+      <button class="filter-btn" data-filter="newborn" role="tab" aria-selected="false">👶 Newborn</button>
+      <button class="filter-btn" data-filter="christening" role="tab" aria-selected="false">🕊️ Christening</button>
+      <button class="filter-btn" data-filter="family" role="tab" aria-selected="false">👨‍👩‍👧‍👦 Family</button>
+      <button class="filter-btn" data-filter="milestones" role="tab" aria-selected="false">🌟 Milestones</button>
+    </div>
+
+    <div class="masonry" id="masonry-grid" role="list" aria-label="Photo grid">
+      <!-- 20 photo slots with varied styles -->
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ MOMENTS CAROUSEL ════════════ -->
+<section class="moments-section section" id="moments" aria-labelledby="moments-title">
+  <div class="section-inner" style="padding-bottom:0">
+    <div class="section-head reveal">
+      <span class="section-tag">🌟 Special Moments</span>
+      <h2 class="section-title" id="moments-title">Memories to Treasure</h2>
+      <p class="section-sub">Swipe to explore Dylan's favorite moments</p>
+    </div>
+  </div>
+  <div class="carousel-track-wrap">
+    <div class="carousel-track" id="carousel" role="list" aria-label="Moments carousel">
+      <!-- filled by JS -->
+    </div>
+  </div>
+  <div class="carousel-nav">
+    <button class="carousel-btn" id="car-prev" aria-label="Previous">‹</button>
+    <button class="carousel-btn" id="car-next" aria-label="Next">›</button>
+  </div>
+</section>
+
+<!-- ════════════ MEMORY WALL / BENTO ════════════ -->
+<section class="memory-section section" id="memories" aria-labelledby="memory-title">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="section-tag">💝 Memory Wall</span>
+      <h2 class="section-title" id="memory-title">A Collection of <span style="color:var(--pink-deep)">Joy</span></h2>
+      <p class="section-sub">Every moment, forever framed</p>
+    </div>
+    <div class="bento reveal" id="bento-grid" role="list" aria-label="Memory wall grid">
+      <!-- filled by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ════════════ WISHES ════════════ -->
+<section class="wishes-section section" id="wishes" aria-labelledby="wishes-title">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="section-tag">✉️ Guestbook</span>
+      <h2 class="section-title" id="wishes-title">Leave a Wish for Dylan</h2>
+      <p class="section-sub">Your words will become part of his story</p>
+    </div>
+    <div class="wishes-grid">
+      <div class="wish-cards reveal" id="wish-list">
+        <!-- seeded + user entries -->
+      </div>
+      <div class="wish-form-box reveal">
+        <h3 class="wish-form-title">Write a Blessing 🌸</h3>
+        <p class="wish-form-sub">Share your love, prayers, and wishes for little Dylan on this beautiful day.</p>
+        <div id="wish-form">
+          <div class="form-row">
+            <label class="form-lbl" for="w-name">Your Name</label>
+            <input class="form-inp" type="text" id="w-name" placeholder="e.g. Lola Cora" autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label class="form-lbl" for="w-role">Relation to Dylan</label>
+            <input class="form-inp" type="text" id="w-role" placeholder="e.g. Ninang, Tito, Family Friend">
+          </div>
+          <div class="form-row">
+            <label class="form-lbl" for="w-msg">Your Message</label>
+            <textarea class="form-ta" id="w-msg" placeholder="Type your heartfelt wish here…"></textarea>
+          </div>
+          <button class="form-btn" onclick="submitWish()">Send My Wish 💌</button>
+        </div>
+        <div class="form-success" id="wish-success">
+          <div class="big-emoji">🌸</div>
+          <p>Your wish has been saved!</p>
+          <small>Thank you for making Dylan's day even more special.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-inner">
+    <button class="lb-close" id="lb-close" aria-label="Close">✕</button>
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photo">‹</button>
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next photo">›</button>
+    <div class="lb-photo" id="lb-photo">
+      <div class="lb-sticker" id="lb-sticker"></div>
+      <div id="lb-emoji" style="font-size:8rem;position:relative;z-index:1"></div>
+    </div>
+    <div class="lb-bottom">
+      <p class="lb-caption" id="lb-caption"></p>
+      <span class="lb-count" id="lb-count"></span>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-deco" aria-hidden="true">
+    <span>👶</span><span>🍼</span><span>🌟</span><span>💛</span><span>🕊️</span>
+  </div>
+  <p class="footer-logo">Dylan Hernandez</p>
+  <p class="footer-tagline">Holy Baptism · June 29, 2025 · Taal, Batangas</p>
+  <div class="footer-hearts" aria-hidden="true">💛 🤍 💙 🌿 💜</div>
+  <p class="footer-copy">Crafted with love for a day our hearts will always remember.</p>
+</footer>
+
+<!-- ════════════════ SCRIPT ════════════════ -->
+<script>
+/* ─── DATA ─────────────────────────────── */
+const PHOTOS = [
+  {id:0,emoji:'👶',label:'Newborn',caption:'Just arrived — brand new and perfect',category:'newborn',
+   bg:'linear-gradient(135deg,#FFD6E7,#EAE0FF)',accent:'#E8799F'},
+  {id:1,emoji:'😴',label:'Sweet Dreams',caption:'Peaceful naps, dreaming of milk',category:'newborn',
+   bg:'linear-gradient(135deg,#C8E6FF,#D4F0D0)',accent:'#7EC8E3'},
+  {id:2,emoji:'🛁',label:'Bath Time',caption:'First bath — not sure about this yet!',category:'milestones',
+   bg:'linear-gradient(135deg,#D4F0D0,#C8E6FF)',accent:'#7BC47A'},
+  {id:3,emoji:'😊',label:'First Smile',caption:'That grin stole every heart in the room',category:'milestones',
+   bg:'linear-gradient(135deg,#FFF3C4,#FFD6E7)',accent:'#F5C842'},
+  {id:4,emoji:'👨‍👩‍👧‍👦',label:'Family Love',caption:'The whole world in one hug',category:'family',
+   bg:'linear-gradient(135deg,#EAE0FF,#FFD6E7)',accent:'#9B80E0'},
+  {id:5,emoji:'🕊️',label:'Christening',caption:'Blessed and welcomed into the faith',category:'christening',
+   bg:'linear-gradient(135deg,#FFFEF0,#EAE0FF)',accent:'#C9A96E'},
+  {id:6,emoji:'🍼',label:'Feeding Time',caption:'Milk first, everything else later',category:'newborn',
+   bg:'linear-gradient(135deg,#FFD6E7,#FFF3C4)',accent:'#E8799F'},
+  {id:7,emoji:'✞',label:'The Blessing',caption:'Father Carlo blessed our little miracle',category:'christening',
+   bg:'linear-gradient(135deg,#EAE0FF,#D4F0D0)',accent:'#9B80E0'},
+  {id:8,emoji:'👴👵',label:'With Grandparents',caption:'Lolo at Lola, bursting with pride',category:'family',
+   bg:'linear-gradient(135deg,#FFF3C4,#D4F0D0)',accent:'#7BC47A'},
+  {id:9,emoji:'🤲',label:'Tiny Hands',caption:'Tiny fingers, holding our whole hearts',category:'newborn',
+   bg:'linear-gradient(135deg,#C8E6FF,#EAE0FF)',accent:'#7EC8E3'},
+  {id:10,emoji:'🎀',label:'All Dressed Up',caption:'The most dapper baby in the room',category:'christening',
+   bg:'linear-gradient(135deg,#FFD6E7,#C8E6FF)',accent:'#E8799F'},
+  {id:11,emoji:'😂',label:'Funny Face',caption:'Dylan clearly has opinions already',category:'milestones',
+   bg:'linear-gradient(135deg,#FFF3C4,#C8E6FF)',accent:'#F5C842'},
+  {id:13,emoji:'🙏',label:'A Prayer',caption:'A family united in faith and gratitude',category:'christening',
+   bg:'linear-gradient(135deg,#EAE0FF,#FFD6E7)',accent:'#9B80E0'},
+  {id:14,emoji:'🌟',label:'Golden Hour',caption:'Afternoon light on our golden baby',category:'milestones',
+   bg:'linear-gradient(135deg,#FFF3C4,#FFD6E7)',accent:'#F5C842'},
+  {id:15,emoji:'🤱',label:'Mama\'s Boy',caption:'Safe, warm, and loved infinitely',category:'family',
+   bg:'linear-gradient(135deg,#FFD6E7,#EAE0FF)',accent:'#E8799F'},
+  {id:16,emoji:'👣',label:'Footprints',caption:'Little steps, big adventures ahead',category:'newborn',
+   bg:'linear-gradient(135deg,#C8E6FF,#D4F0D0)',accent:'#7EC8E3'},
+  {id:17,emoji:'🎊',label:'Celebration',caption:'Everyone gathered to celebrate Dylan',category:'christening',
+   bg:'linear-gradient(135deg,#EAE0FF,#FFF3C4)',accent:'#9B80E0'},
+  {id:18,emoji:'💛',label:'Pure Joy',caption:'Exactly this — pure, simple joy',category:'milestones',
+   bg:'linear-gradient(135deg,#FFF3C4,#D4F0D0)',accent:'#F5C842'},
+  {id:19,emoji:'🏠',label:'Coming Home',caption:'First day home, already the boss',category:'newborn',
+   bg:'linear-gradient(135deg,#D4F0D0,#EAE0FF)',accent:'#7BC47A'},
+];
+
+const MOMENTS = [
+  {emoji:'👶',title:'The First Hour',caption:'Everything we ever needed, arrived in under 7 pounds.',bg:'linear-gradient(135deg,#FFD6E7,#EAE0FF)'},
+  {emoji:'😴',title:'Sleeping Angel',caption:'When he sleeps, the whole house holds its breath.',bg:'linear-gradient(135deg,#C8E6FF,#D4F0D0)'},
+  {emoji:'😊',title:'First Real Smile',caption:'We melted. Completely and utterly melted.',bg:'linear-gradient(135deg,#FFF3C4,#FFD6E7)'},
+  {emoji:'🛁',title:'Splish Splash',caption:'Warm water, tiny toes, biggest personality.',bg:'linear-gradient(135deg,#D4F0D0,#C8E6FF)'},
+  {emoji:'✞',title:'Christening Day',caption:'A sacred promise made, surrounded by love.',bg:'linear-gradient(135deg,#EAE0FF,#FFF3C4)'},
+  {emoji:'👣',title:'First Steps Ahead',caption:'So much world waiting for these little feet.',bg:'linear-gradient(135deg,#FFD6E7,#D4F0D0)'},
+  {emoji:'🤱',title:'Mommy & Me',caption:'The safest place in the world — her arms.',bg:'linear-gradient(135deg,#EAE0FF,#FFD6E7)'},
+  {emoji:'👨‍👧',title:'Daddy\'s Little One',caption:'Already wrapped around those tiny fingers.',bg:'linear-gradient(135deg,#C8E6FF,#EAE0FF)'},
+];
+
+const BENTO = [
+  {emoji:'✞',label:'Christened',caption:'Blessed in faith',cls:'big',bg:'linear-gradient(160deg,#EAE0FF,#FFD6E7)'},
+  {emoji:'👶',label:'Day One',caption:'First breath',cls:'',bg:'linear-gradient(135deg,#FFD6E7,#EAE0FF)'},
+  {emoji:'💛',label:'Loved',caption:'Beyond measure',cls:'',bg:'linear-gradient(135deg,#FFF3C4,#D4F0D0)'},
+  {emoji:'😊',label:'First Smile',caption:'Stole our hearts',cls:'wide',bg:'linear-gradient(135deg,#D4F0D0,#C8E6FF)'},
+  {emoji:'👣',label:'Footprints',caption:'So tiny, so perfect',cls:'tall',bg:'linear-gradient(135deg,#C8E6FF,#EAE0FF)'},
+  {emoji:'🍼',label:'Milk O\'Clock',caption:'Every 2 hours',cls:'',bg:'linear-gradient(135deg,#FFF3C4,#FFD6E7)'},
+  {emoji:'😴',label:'Dreamland',caption:'Sweet sleeper',cls:'',bg:'linear-gradient(135deg,#D4F0D0,#FFF3C4)'},
+  {emoji:'🎊',label:'Celebration',caption:'Family together',cls:'wide',bg:'linear-gradient(135deg,#FFD6E7,#EAE0FF)'},
+];
+
+const SEEDS = [
+  {name:'Lola Caring',role:'Grandmother',emoji:'👵',color:'#FFD6E7',accent:'#E8799F',
+   text:'Dylan, you are the answer to every prayer this family has ever sent. I have loved you since before you took your first breath.'},
+  {name:'Mama & Dada',role:'Parents',emoji:'💑',color:'#EAE0FF',accent:'#9B80E0',
+   text:'You are our greatest adventure, our most beautiful surprise, and the best thing that has ever happened to us.'},
+  {name:'Ninong Carlo',role:'Godfather',emoji:'🕊️',color:'#D4F0D0',accent:'#7BC47A',
+   text:'Dylan, I promise to always be here — to pray for you, to guide you, and to celebrate every little victory with you.'},
+  {name:'Tita Rizza',role:'Auntie',emoji:'🌸',color:'#FFF3C4',accent:'#F5C842',
+   text:'The moment I held you, my whole heart grew three sizes. You are the most precious thing in this family, and that is saying a lot!'},
+];
+
+/* ─── MASONRY BUILD ──────────────────── */
+function buildMasonry() {
+  const grid = document.getElementById('masonry-grid');
+  grid.innerHTML = PHOTOS.map((p,i) => `
+    <div class="masonry-item reveal" role="listitem" data-category="${p.category}" 
+         data-index="${i}" tabindex="0" aria-label="View photo: ${p.label}"
+         style="--delay:${i*40}ms">
+      <div class="photo-thumb" style="background:${p.bg}">
+        <div class="photo-thumb-inner">
+          <span style="font-size:2.8rem">${p.emoji}</span>
+          <span class="lbl">${p.label}</span>
+        </div>
+      </div>
+      <div class="photo-overlay">
+        <p class="photo-overlay-caption">${p.caption}</p>
+      </div>
+      <button class="photo-heart" aria-label="Like this photo" data-id="${i}"
+              onclick="toggleHeart(event,${i})">🤍</button>
+    </div>
+  `).join('');
+
+  // click/key handlers
+  grid.querySelectorAll('.masonry-item').forEach(el => {
+    el.addEventListener('click', e => {
+      if(e.target.closest('.photo-heart')) return;
+      openLB(+el.dataset.index);
+    });
+    el.addEventListener('keydown', e => {
+      if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(+el.dataset.index)}
+    });
+  });
+  reObserve();
+}
+
+/* ─── CAROUSEL BUILD ─────────────────── */
+function buildCarousel() {
+  const track = document.getElementById('carousel');
+  track.innerHTML = MOMENTS.map((m,i) => `
+    <div class="carousel-card" role="listitem" data-ci="${i}" tabindex="0" 
+         aria-label="${m.title}" style="--bg:${m.bg}">
+      <div class="carousel-photo" style="background:${m.bg}">
+        <span style="font-size:4.5rem;position:relative;z-index:1">${m.emoji}</span>
+      </div>
+      <div class="carousel-meta">
+        <h3 class="carousel-title">${m.title}</h3>
+        <p class="carousel-caption">${m.caption}</p>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ─── BENTO BUILD ────────────────────── */
+function buildBento() {
+  const grid = document.getElementById('bento-grid');
+  grid.innerHTML = BENTO.map(b => `
+    <div class="bento-cell ${b.cls}" role="listitem" style="background:${b.bg}" 
+         aria-label="${b.label}">
+      <span style="font-size:3.2rem;position:relative;z-index:1">${b.emoji}</span>
+      <div class="bento-overlay">
+        <p>${b.caption}</p>
+        <div class="bento-badge">${b.label}</div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ─── WISH CARDS ─────────────────────── */
+function buildWishes() {
+  const list = document.getElementById('wish-list');
+  const stored = JSON.parse(localStorage.getItem('dylan-wishes-v2') || '[]');
+  const all = [...stored, ...SEEDS];
+  list.innerHTML = all.map(w => `
+    <div class="wish-card" style="--c:${w.accent||'#E8799F'}">
+      <p class="wish-text">"${w.text}"</p>
+      <div class="wish-author">
+        <div class="wish-avatar" style="background:${w.color||'#FFD6E7'}">${w.emoji||'💛'}</div>
+        <div>
+          <p class="wish-name">${w.name}</p>
+          <p class="wish-role">${w.role||''}</p>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ─── SUBMIT WISH ────────────────────── */
+function submitWish() {
+  const name = document.getElementById('w-name').value.trim();
+  const role = document.getElementById('w-role').value.trim();
+  const msg  = document.getElementById('w-msg').value.trim();
+  if(!name||!msg){
+    document.getElementById('w-name').focus();
+    document.getElementById('w-name').style.borderColor='var(--pink-deep)';
+    return;
+  }
+  const entry = {name,role,text:msg,emoji:'💌',color:'#FFD6E7',accent:'#E8799F'};
+  const stored = JSON.parse(localStorage.getItem('dylan-wishes-v2')||'[]');
+  stored.unshift(entry);
+  try{localStorage.setItem('dylan-wishes-v2',JSON.stringify(stored))}catch(e){}
+
+  const card = document.createElement('div');
+  card.className = 'wish-card';
+  card.style.cssText = '--c:#E8799F;opacity:0;transform:translateY(-12px)';
+  card.innerHTML = `
+    <p class="wish-text">"${msg}"</p>
+    <div class="wish-author">
+      <div class="wish-avatar" style="background:#FFD6E7">💌</div>
+      <div><p class="wish-name">${name}</p><p class="wish-role">${role}</p></div>
+    </div>`;
+  document.getElementById('wish-list').prepend(card);
+  requestAnimationFrame(()=>{card.style.transition='all 0.5s';card.style.opacity='1';card.style.transform='translateY(0)'});
+
+  document.getElementById('wish-form').style.display='none';
+  document.getElementById('wish-success').classList.add('show');
+}
+
+/* ─── LIGHTBOX ───────────────────────── */
+let lbIndex=0;
+const lb = document.getElementById('lb');
+function openLB(idx){
+  lbIndex=idx;renderLB();
+  lb.classList.add('open');document.body.style.overflow='hidden';
+  document.getElementById('lb-close').focus();
+}
+function closeLB(){lb.classList.remove('open');document.body.style.overflow=''}
+function renderLB(){
+  const p=PHOTOS[lbIndex];
+  lb.querySelector('.lb-photo').style.background=p.bg;
+  document.getElementById('lb-emoji').textContent=p.emoji;
+  document.getElementById('lb-sticker').textContent=p.label;
+  document.getElementById('lb-caption').textContent=p.caption;
+  document.getElementById('lb-count').textContent=`${lbIndex+1} of ${PHOTOS.length}`;
+}
+document.getElementById('lb-close').onclick=closeLB;
+document.getElementById('lb-prev').onclick=()=>{lbIndex=(lbIndex-1+PHOTOS.length)%PHOTOS.length;renderLB()};
+document.getElementById('lb-next').onclick=()=>{lbIndex=(lbIndex+1)%PHOTOS.length;renderLB()};
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
+document.addEventListener('keydown',e=>{
+  if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')closeLB();
+  if(e.key==='ArrowLeft'){lbIndex=(lbIndex-1+PHOTOS.length)%PHOTOS.length;renderLB()}
+  if(e.key==='ArrowRight'){lbIndex=(lbIndex+1)%PHOTOS.length;renderLB()}
+});
+// swipe
+let tx=0;
+lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{
+  const d=tx-e.changedTouches[0].clientX;
+  if(Math.abs(d)>50){lbIndex=(d>0?(lbIndex+1)%PHOTOS.length:(lbIndex-1+PHOTOS.length)%PHOTOS.length);renderLB()}
+},{passive:true});
+
+/* ─── FILTER ─────────────────────────── */
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-selected','false')});
+    btn.classList.add('active');btn.setAttribute('aria-selected','true');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.masonry-item').forEach(el=>{
+      const show=f==='all'||el.dataset.category===f;
+      el.classList.toggle('hidden',!show);
+    });
+  });
+});
+
+/* ─── HEART / LIKE ───────────────────── */
+const liked=new Set(JSON.parse(localStorage.getItem('dylan-liked')||'[]'));
+function toggleHeart(e,id){
+  e.stopPropagation();
+  const btn=e.currentTarget;
+  if(liked.has(id)){liked.delete(id);btn.textContent='🤍';btn.classList.remove('liked')}
+  else{liked.add(id);btn.textContent='❤️';btn.classList.add('liked');btn.style.transform='scale(1.4)';setTimeout(()=>btn.style.transform='',300)}
+  try{localStorage.setItem('dylan-liked',JSON.stringify([...liked]))}catch(e){}
+}
+// restore hearts on load
+function restoreHearts(){
+  document.querySelectorAll('.photo-heart').forEach(btn=>{
+    if(liked.has(+btn.dataset.id)){btn.textContent='❤️';btn.classList.add('liked')}
+  });
+}
+
+/* ─── CAROUSEL NAV ───────────────────── */
+document.getElementById('car-prev').onclick=()=>{
+  const t=document.getElementById('carousel');
+  t.scrollBy({left:-304,behavior:'smooth'});
+};
+document.getElementById('car-next').onclick=()=>{
+  const t=document.getElementById('carousel');
+  t.scrollBy({left:304,behavior:'smooth'});
+};
+
+/* ─── MOBILE NAV ─────────────────────── */
+const burgerBtn=document.getElementById('burger-btn');
+const navDrawer=document.getElementById('nav-drawer');
+let navOpen=false;
+function closeNav(){navDrawer.classList.remove('open');navOpen=false;burgerBtn.setAttribute('aria-expanded','false');document.body.style.overflow=''}
+burgerBtn.addEventListener('click',()=>{
+  navOpen=!navOpen;navDrawer.classList.toggle('open',navOpen);
+  burgerBtn.setAttribute('aria-expanded',navOpen);document.body.style.overflow=navOpen?'hidden':'';
+});
+
+/* ─── NAV SCROLL ─────────────────────── */
+window.addEventListener('scroll',()=>{
+  document.getElementById('main-nav').classList.toggle('glass',window.scrollY>40);
+},{passive:true});
+
+/* ─── REVEAL OBSERVER ────────────────── */
+let revObs;
+function reObserve(){
+  if(revObs)revObs.disconnect();
+  revObs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        const delay=+e.target.style.getPropertyValue('--delay').replace('ms','')||0;
+        setTimeout(()=>e.target.classList.add('on'),delay);
+        revObs.unobserve(e.target);
+      }
+    });
+  },{threshold:0.08,rootMargin:'0px 0px -30px 0px'});
+  document.querySelectorAll('.reveal:not(.on)').forEach(el=>revObs.observe(el));
+}
+
+/* ─── POLAROIDS ──────────────────────── */
+function showPolaroids(){
+  document.querySelectorAll('.polaroid').forEach((p,i)=>{
+    setTimeout(()=>{p.classList.add('show')},600+i*180);
+  });
+  // gentle wobble on mouse move (desktop)
+  document.addEventListener('mousemove',e=>{
+    const cx=window.innerWidth/2,cy=window.innerHeight/2;
+    const dx=(e.clientX-cx)/cx,dy=(e.clientY-cy)/cy;
+    document.querySelectorAll('.polaroid').forEach((p,i)=>{
+      const base=parseFloat(p.style.transform.match(/rotate\(([-\d.]+)deg\)/)?.[1]||0);
+      const px=dx*(4+i*1.5),py=dy*(3+i);
+      p.style.transform=`rotate(${base}deg) translate(${px}px,${py}px)`;
+    });
+  },{passive:true});
+}
+
+/* ─── AMBIENT FLOATS ─────────────────── */
+const DECOS=['⭐','✨','🌸','💛','🍼','💫','🌙','⭐','🌟'];
+function startDecos(){
+  const layer=document.getElementById('deco-layer');
+  function spawn(){
+    if(document.hidden)return;
+    const el=document.createElement('div');
+    el.className='deco-float';
+    el.textContent=DECOS[Math.floor(Math.random()*DECOS.length)];
+    const x=Math.random()*100;
+    const dur=14+Math.random()*18;
+    const r0=Math.random()*60-30,r1=r0+Math.random()*60-30;
+    el.style.cssText=`left:${x}%;--r0:${r0}deg;--r1:${r1}deg;animation-duration:${dur}s;font-size:${0.8+Math.random()*0.7}rem`;
+    layer.appendChild(el);
+    el.addEventListener('animationend',()=>el.remove());
+  }
+  for(let i=0;i<5;i++)setTimeout(spawn,i*2200);
+  setInterval(spawn,3200);
+}
+
+/* ─── INIT ───────────────────────────── */
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    document.getElementById('loader').classList.add('out');
+    showPolaroids();
+    startDecos();
+  },1100);
+  buildMasonry();
+  buildCarousel();
+  buildBento();
+  buildWishes();
+  restoreHearts();
+  reObserve();
+});
+</script>
+</body>
+</html>
